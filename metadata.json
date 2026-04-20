@@ -1,0 +1,6 @@
+{
+  "name": "자이로 표리현상과 가속도 보정 (Gyro Drift & Correction)",
+  "description": "자이로 센서의 각속도 적분 시 발생하는 오차(Drift)와 가속도 센서를 이용한 보정 원리를 설명하는 인터랙티브 시뮬레이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
